@@ -1,0 +1,24 @@
+set echo on
+SPOOL beans_2_&_CONNECT_IDENTIFIER..lst
+
+set heading off
+
+prompt Bruker:
+select user from dual;
+prompt
+prompt Versjon:
+select * from edb_revision;
+prompt
+set heading on
+
+
+<files>
+
+
+UPDATE EDB_REVISION 
+SET revision = '<package_version>'
+WHERE  revtype  = 'FSB';
+
+COMMIT;
+
+SPOOL OFF

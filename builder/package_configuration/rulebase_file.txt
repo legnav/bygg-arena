@@ -1,0 +1,1 @@
+   siamo_admin.loadrulebase('<file-without-extension>');

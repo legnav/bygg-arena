@@ -1,0 +1,32 @@
+INFO 2025-09-25 13:53:41  ======================================================================================================================
+INFO 2025-09-25 13:53:41  Running Package Builder version 1.4.8.0 to build the delivery AREEL9-25AE
+INFO 2025-09-25 13:53:41  Subversion URL: https://versjonskontroll.adeo.no/svn/nav-arena/dev/branches/EL9-25
+INFO 2025-09-25 13:53:41  Starting delivery...
+INFO 2025-09-25 13:53:41  
+Custom issues (subset of the delivered issues):
+ARENA-10863, ARENA-10887
+
+INFO 2025-09-25 13:53:42  
+-----------------------------------------------------------------
+Delivering the issues: ARENA-10863, ARENA-10887
+-----------------------------------------------------------------
+
+ERROR 2025-09-25 13:53:42  Trying to show issues list info: Error occured getting issues from Jira
+<urlopen error unknown url type: https>
+WARNING 2025-09-25 13:53:42  Stopping the application.
+INFO 2025-09-25 14:13:35  ======================================================================================================================
+INFO 2025-09-25 14:13:35  Running Package Builder version 1.4.8.0 to build the delivery AREEL9-25AE
+INFO 2025-09-25 14:13:35  Subversion URL: https://versjonskontroll.adeo.no/svn/nav-arena/dev/branches/EL9-25
+INFO 2025-09-25 14:13:35  Starting delivery...
+INFO 2025-09-25 14:13:35  
+Custom issues (subset of the delivered issues):
+ARENA-10863, ARENA-10887
+
+INFO 2025-09-25 14:13:36  
+-----------------------------------------------------------------
+Delivering the issues: ARENA-10863, ARENA-10887
+-----------------------------------------------------------------
+
+ERROR 2025-09-25 14:13:36  Trying to show issues list info: Error occured getting issues from Jira
+<urlopen error unknown url type: https>
+WARNING 2025-09-25 14:13:36  Stopping the application.

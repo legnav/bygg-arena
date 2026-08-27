@@ -1,0 +1,4 @@
+-- Skript-filer som skal kjøres med bruker siamo for leveransepakken <package_version>: 
+
+<files>
+

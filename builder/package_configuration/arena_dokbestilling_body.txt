@@ -1,0 +1,27 @@
+set echo on
+spool arena_dokbestilling_&_CONNECT_IDENTIFIER..lst
+
+set heading off
+
+prompt Database:
+select name from v$database;
+prompt
+prompt Bruker:
+select user from dual;
+prompt
+prompt Versjon:
+select * from edb_revision;
+prompt
+set heading on
+
+
+<files>
+
+
+update edb_revision
+set revision='<package_version>'
+where revtype='KONV';
+
+commit;
+
+spool off

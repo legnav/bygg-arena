@@ -1,0 +1,12 @@
+spool rulebase_&_CONNECT_IDENTIFIER..lst
+set scan off
+set echo on
+set serveroutput on size 1000000
+BEGIN
+   dbms_java.set_output(1000000);
+<files>
+END;
+/
+commit;
+spool off
+

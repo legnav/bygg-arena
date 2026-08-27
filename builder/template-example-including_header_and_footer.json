@@ -1,0 +1,77 @@
+["load_database", "database", [
+		["siamo", "arena_modell", [ 
+				["siamo_header.txt", ".", []],
+				["load_dbhendelser", ".", [
+						["<siamo_modell>.sql", ".", []]
+					]],
+				["load_phd", ".", [
+						["<siamo>.phd", ".", []]
+					]],
+				["load_views", ".", [
+						["<siamo>.vw", ".", []]
+					]],
+				["load_pbd", ".", [
+						["<siamo>.pbd", ".", []]
+					]],
+				["load_fasteregistre", ".", [
+						["<siamo_kode>.sql", ".", []]
+					]],
+				["siamo_footer.txt", ".", []]
+			]],
+		["grense", "grensesnitt", [ 
+				["load_dbhendelser", ".", [
+						["<grensesnitt_modell>.sql", ".", []]
+					]],
+				["load_phd", ".", [
+						["<grensesnitt>.phd", ".", []]
+					]],
+				["load_views", ".", [
+						["<grensesnitt>.vw", ".", []]
+					]],
+				["load_pbd", ".", [
+						["<grensesnitt>.pbd", ".", []]
+					]],
+				["load_fasteregistre", ".", [
+						["<grensesnitt_kode>.sql", ".", []]
+					]]
+			]],
+		["beans", "beans_rammeverk", [ 
+				["load_dbhendelser", ".", [
+						["<beans_modell>.sql", ".", []]
+					]],
+				["load_phd", ".", [
+						["<beans>.phd", ".", []]
+					]],
+				["load_views", ".", [
+						["<beans>.vw", ".", []]
+					]],
+				["load_pbd", ".", [
+						["<beans>.pbd", ".", []]
+					]],
+				["load_fasteregistre", ".", [
+						["<beans_kode>.sql", ".", []]
+					]]
+			]],
+		["aol", "aol", [ 
+				["load_dbhendelser", ".", [
+						["<aol_modell>.sql", ".", []]
+					]],
+				["load_phd", ".", [
+						["<aol>.phd", ".", []]
+					]],
+				["load_views", ".", [
+						["<aol>.vw", ".", []]
+					]],
+				["load_pbd", ".", [
+						["<aol>.pbd", ".", []]
+					]],
+				["load_fasteregistre", ".", [
+						["<aol_kode>.sql", ".", []]
+					]]
+			]],
+		["script", "script", [ 
+				["<script>.sql", ".", []]
+			]]
+		]]
+
+

@@ -1,0 +1,4 @@
+-- Skript-filer som skal kjøres med bruker beans for leveransepakken <package_version>: 
+
+<files>
+

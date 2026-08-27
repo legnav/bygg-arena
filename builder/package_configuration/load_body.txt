@@ -1,0 +1,6 @@
+set scan off
+set echo on
+
+<files>
+
+commit;

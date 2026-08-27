@@ -1,0 +1,17 @@
+package_version=HL4-13XY
+status=lukket
+tidspunkt=28.11.2013
+level=STI
+[PKGIRAFF-236]
+    svn#10122
+        database/grensesnitt/main/script/25408_oppdater_person_fra_TPS.sql
+    svn#10077
+        database/aol/main/pakker/aol_tps.pbd
+    svn#10076
+        database/grensesnitt/main/script/25408_oppdater_person_fra_TPS.sql
+[PKGIRAFF-147]
+    svn#9447
+        database/grensesnitt/main/triggere/trg_ai_person.trg
+        database/grensesnitt/main/triggere/trg_au_person.trg
+        database/grensesnitt/main/triggere/trg_ai_meldeplikt.trg
+        database/grensesnitt/main/triggere/trg_au_meldeplikt.trg

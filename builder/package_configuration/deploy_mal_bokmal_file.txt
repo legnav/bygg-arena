@@ -1,0 +1,2 @@
+  Oppdater_Mal('<file>', v_dir_bokmaal, v_bokmaal);
+

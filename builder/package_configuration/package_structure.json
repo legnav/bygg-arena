@@ -1,0 +1,250 @@
+["<load_database.txt>", "database", [
+		["<siamo.sql>", "arena_modell", [ 
+				["<load_dbhendelser.sql>", ".", [
+						["<siamo_modell>.tab", ".", []],
+						["<siamo_modell>.typ", ".", []],
+						["<siamo_modell>.con", ".", []],
+						["<siamo_modell>.ind", ".", []],
+						["<siamo_modell>.sqs", ".", []],
+						["<siamo_modell>.grt", ".", []],
+						["<siamo_modell>.drp", ".", []],
+						["<siamo_modell>.syn", ".", []],
+						["<siamo_modell>.ctx", ".", []]
+					]],
+				["<load_phd.sql>", ".", [
+						["<siamo>.phd", ".", []]
+					]],
+				["<load_views.sql>", ".", [
+						["<siamo>.vw", ".", []]
+					]],
+				["<load_pbd.sql>", ".", [
+						["<siamo>.pbd", ".", []]
+					]],
+				["<load_triggers.sql>", ".", [
+						["<siamo>.trg", ".", []]
+					]],
+				["<load_fasteregistre.sql>", ".", [
+						["<siamo_kode>.sql", ".", []]
+					]]
+			]],
+		["<grense.sql>", "grensesnitt", [ 
+				["<load_dbhendelser.sql>", ".", [
+						["<grensesnitt_modell>.tab", ".", []],
+						["<grensesnitt_modell>.typ", ".", []],
+						["<grensesnitt_modell>.con", ".", []],
+						["<grensesnitt_modell>.ind", ".", []],
+						["<grensesnitt_modell>.sqs", ".", []],
+						["<grensesnitt_modell>.grt", ".", []],
+						["<grensesnitt_modell>.drp", ".", []],
+						["<grensesnitt_modell>.syn", ".", []],
+						["<grensesnitt_modell>.ctx", ".", []]
+					]],
+				["<load_phd.sql>", ".", [
+						["<grensesnitt>.phd", ".", []]
+					]],
+				["<load_views.sql>", ".", [
+						["<grensesnitt>.vw", ".", []]
+					]],
+				["<load_pbd.sql>", ".", [
+						["<grensesnitt>.pbd", ".", []]
+					]],
+				["<load_triggers.sql>", ".", [
+						["<grensesnitt>.trg", ".", []]
+					]],
+				["<load_fasteregistre.sql>", ".", [
+						["<grensesnitt_kode>.sql", ".", []]
+					]]
+			]],
+		["<beans.sql>", "beans_rammeverk", [ 
+				["<load_dbhendelser.sql>", ".", [
+						["<beans_modell>.tab", ".", []],
+						["<beans_modell>.typ", ".", []],
+						["<beans_modell>.con", ".", []],
+						["<beans_modell>.ind", ".", []],
+						["<beans_modell>.sqs", ".", []],
+						["<beans_modell>.grt", ".", []],
+						["<beans_modell>.drp", ".", []],
+						["<beans_modell>.syn", ".", []],
+						["<beans_modell>.ctx", ".", []]
+					]],
+				["<load_phd.sql>", ".", [
+						["<beans>.phd", ".", []]
+					]],
+				["<load_views.sql>", ".", [
+						["<beans>.vw", ".", []]
+					]],
+				["<load_pbd.sql>", ".", [
+						["<beans>.pbd", ".", []]
+					]],
+				["<load_pbd.sql>", ".", [
+						["<beans>.trg", ".", []]
+					]],
+				["<load_fasteregistre.sql>", ".", [
+						["<beans_kode>.sql", ".", []]
+					]]
+			]],
+		["<aol.sql>", "aol", [ 
+				["<load_dbhendelser.sql>", ".", [
+						["<aol_modell>.tab", ".", []],
+						["<aol_modell>.typ", ".", []],
+						["<aol_modell>.con", ".", []],
+						["<aol_modell>.ind", ".", []],
+						["<aol_modell>.sqs", ".", []],
+						["<aol_modell>.grt", ".", []],
+						["<aol_modell>.drp", ".", []],
+						["<aol_modell>.syn", ".", []],
+						["<aol_modell>.ctx", ".", []]
+					]],
+				["<load_phd.sql>", ".", [
+						["<aol>.phd", ".", []]
+					]],
+				["<load_views.sql>", ".", [
+						["<aol>.vw", ".", []]
+					]],
+				["<load_pbd.sql>", ".", [
+						["<aol>.pbd", ".", []]
+					]],
+				["<load_pbd.sql>", ".", [
+						["<aol>.trg", ".", []]
+					]],
+				["<load_fasteregistre.sql>", ".", [
+						["<aol_kode>.sql", ".", []]
+					]]
+			]],
+		["<konv.sql>", "konv", [ 
+				["<load_dbhendelser.sql>", ".", [
+						["<konv_modell>.tab", ".", []],
+						["<konv_modell>.typ", ".", []],
+						["<konv_modell>.con", ".", []],
+						["<konv_modell>.ind", ".", []],
+						["<konv_modell>.sqs", ".", []],
+						["<konv_modell>.grt", ".", []],
+						["<konv_modell>.drp", ".", []],
+						["<konv_modell>.syn", ".", []],
+						["<konv_modell>.ctx", ".", []]
+					]],
+				["<load_phd.sql>", ".", [
+						["<konv>.phd", ".", []]
+					]],
+				["<load_views.sql>", ".", [
+						["<konv>.vw", ".", []]
+					]],
+				["<load_pbd.sql>", ".", [
+						["<konv>.pbd", ".", []]
+					]],
+				["<load_pbd.sql>", ".", [
+						["<konv>.trg", ".", []]
+					]],
+				["<load_fasteregistre.sql>", ".", [
+						["<konv_kode>.sql", ".", []]
+					]]
+			]],
+		["<arena_dokbestilling.sql>", "arena_dokbestilling", [ 
+				["<load_dbhendelser.sql>", ".", [
+						["<arena_dokbestilling_modell>.tab", ".", []],
+						["<arena_dokbestilling_modell>.typ", ".", []],
+						["<arena_dokbestilling_modell>.con", ".", []],
+						["<arena_dokbestilling_modell>.ind", ".", []],
+						["<arena_dokbestilling_modell>.sqs", ".", []],
+						["<arena_dokbestilling_modell>.grt", ".", []],
+						["<arena_dokbestilling_modell>.drp", ".", []],
+						["<arena_dokbestilling_modell>.syn", ".", []],
+						["<arena_dokbestilling_modell>.ctx", ".", []]
+					]],
+				["<load_phd.sql>", ".", [
+						["<arena_dokbestilling>.phd", ".", []]
+					]],
+				["<load_views.sql>", ".", [
+						["<arena_dokbestilling>.vw", ".", []]
+					]],
+				["<load_pbd.sql>", ".", [
+						["<arena_dokbestilling>.pbd", ".", []]
+					]],
+				["<load_pbd.sql>", ".", [
+						["<arena_dokbestilling>.trg", ".", []]
+					]],
+				["<load_fasteregistre.sql>", ".", [
+						["<arena_dokbestilling_kode>.sql", ".", []]
+					]]
+			]],
+		["<arena_admin.sql>", "arena_admin", [ 
+				["<load_dbhendelser.sql>", ".", [
+						["<arena_admin_modell>.tab", ".", []],
+						["<arena_admin_modell>.typ", ".", []],
+						["<arena_admin_modell>.con", ".", []],
+						["<arena_admin_modell>.ind", ".", []],
+						["<arena_admin_modell>.sqs", ".", []],
+						["<arena_admin_modell>.grt", ".", []],
+						["<arena_admin_modell>.drp", ".", []],
+						["<arena_admin_modell>.syn", ".", []],
+						["<arena_admin_modell>.ctx", ".", []]
+					]],
+				["<load_phd.sql>", ".", [
+						["<arena_admin>.phd", ".", []]
+					]],
+				["<load_views.sql>", ".", [
+						["<arena_admin>.vw", ".", []]
+					]],
+				["<load_pbd.sql>", ".", [
+						["<arena_admin>.pbd", ".", []]
+					]],
+				["<load_pbd.sql>", ".", [
+						["<arena_admin>.trg", ".", []]
+					]],
+				["<load_fasteregistre.sql>", ".", [
+						["<arena_admin_kode>.sql", ".", []]
+					]]
+			]],
+		["<processbase.txt>", "unix/u1/oracle/beansdata/processbase", [ 
+				["<loadprocessbase.sql>", ".", [
+						["<processbase>.xml", ".", []]
+					]]
+			]],
+		["<rulebase.txt>", "unix/u1/oracle/beansdata/rulebase", [ 
+				["<loadrulebase.sql>", ".", [
+						["<rulebase>.xml", ".", []]
+					]]
+			]],
+		["<deploy_mal.sql>", "unix/u02/ftp", [ 
+				["<deploy_mal_bokmal_file.txt>", ".", [
+						["<mal_bokmal>.rtf", ".", []]
+					]],
+				["<deploy_mal_nynorsk_file.txt>", "nynorsk", [
+						["<mal_nynorsk>.rtf", ".", []]
+					]]
+			]],
+		["<skjermbilder.txt>", "skjermbilder", [ 
+				["<skj.txt>", ".", [
+						["<skjermbilder>.pll", ".", []],
+						["<skjermbilder>.fmb", ".", []]
+					]]
+			]],
+		["<script.sql>", "script", [ 
+				["<script_siamo.sql>", ".", [
+						["<script_siamo>.sql", ".", []],
+						["<script_siamo>.drp", ".", []],
+						["<script_siamo>.usr", ".", []],
+						["<script_siamo>.tbs", ".", []]
+					]],
+				["<script_grensesnitt.sql>", ".", [
+						["<script_grensesnitt>.sql", ".", []],
+						["<script_grensesnitt>.drp", ".", []],
+						["<script_grensesnitt>.usr", ".", []],
+						["<script_grensesnitt>.tbs", ".", []]
+					]],
+				["<script_beans.sql>", ".", [
+						["<script_beans>.sql", ".", []],
+						["<script_beans>.drp", ".", []],
+						["<script_beans>.usr", ".", []],
+						["<script_beans>.tbs", ".", []]
+					]],
+				["<script_aol.sql>", ".", [
+						["<script_aol>.sql", ".", []],
+						["<script_aol>.drp", ".", []],
+						["<script_aol>.usr", ".", []],
+						["<script_aol>.tbs", ".", []]
+					]]
+			]] 
+		]]
+
+

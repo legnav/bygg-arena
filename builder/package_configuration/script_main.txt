@@ -1,0 +1,4 @@
+-- Skript-filer som skal kjøres for leveransepakken <package_version>: 
+
+<files>
+
