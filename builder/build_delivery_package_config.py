@@ -568,17 +568,14 @@ def approved_revision_range(revision): # To be included in the build, the revisi
 
 import os
 
-if os.name == 'nt': 
-	package_config_dir = 'C:\\dev\\builder\\package_configuration' # DOS
-	export_path = 'C:\\dev\\builderexport' # DOS 
-	package_specifications= 'C:\\dev\\package_specifications' # DOS 
-else: 
-	#package_config_dir = '/cygdrive/c/dev/builder/package_configuration'
-	#export_path = '/cygdrive/c/dev/builderexport'
-	#package_specifications= '/cygdrive/c/dev/package_specifications'
-	package_config_dir = '/drives/c/arena/utils/build/builder/package_configuration' # Running on MobaXterm/BusyBox
-	export_path = '/drives/c/builderexport' # Running on MobaXterm/BusyBox
-	package_specifications= '/drives/c/arena/utils/build/package_specifications' # Running on MobaXterm/BusyBox
+# Windows-only paths (this tool no longer supports Cygwin/MobaXterm/Linux).
+# package_config_dir is derived from this file's own location so it works
+# regardless of where the repository is checked out; export_path and
+# package_specifications are plain local directories -- adjust them if you
+# want the export/specifications to land somewhere other than C:\dev.
+package_config_dir = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'package_configuration')
+export_path = 'C:\\dev\\builderexport'
+package_specifications = 'C:\\dev\\package_specifications'
 
 #=======================================================================================================================
 # Configuration for the release (branch)
